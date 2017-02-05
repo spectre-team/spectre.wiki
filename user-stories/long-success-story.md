@@ -19,7 +19,7 @@ Covers full processing pipeline.
 13. Select an automatically found ROI which visually best overlaps optically
 found tumor.
 14. Calculate coverage statistics.
-15. Create classifier distinguighing selected ROI and the rest of preparation.
+15. Create classifier distinguishing selected ROI and the rest of preparation.
 16. Select GMM-modelled dataset.
 17. Perform DiviK compression.
 18. Select compressed dataset.
