@@ -7,15 +7,15 @@ Indicates, how new user registration should be carried out.
 1. User cannot login, as an account does not exist
 2. Clicks "Register"
 3. Fills up registration data:
- a. E-mail
- b. Password
- c. Title
- d. Name
- e. Surname
- f. Motivation
- g. Affiliation
- h. Accept terms of usage
- i. Captcha
+    - E-mail
+    - Password
+    - Title
+    - Name
+    - Surname
+    - Motivation
+    - Affiliation
+    - Accept terms of usage
+    - Captcha
 4. An account is created in "Disabled" state
 5. User receives an e-mail with registration confirmation
 6. All administrators receive an e-mail with a registration
