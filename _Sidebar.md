@@ -1,4 +1,5 @@
 # Groups
 
-1. [Tests](./_Testing)
-2. [User stories](./_User-stories)
+1. [Home](.)
+2. [Testing](./Testing)
+3. [User stories](./User-stories)
