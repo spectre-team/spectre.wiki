@@ -6,10 +6,8 @@ The main target for testing is:
 * the code performing calculations themselves, as there is no room for code performing faulty calculations, and degradation of functionality after consecutive iterations of such code is inadmissible. **Testing of such code should be done in detailed and restrictive manner.**
 * code providing interface for communication with other modules of the application, including code responsible for sending/receiving data of various type (unprocessed, preprocessed, etc.)
 
-# Frameworks
-These are two most sensible framework, I need to verify additional things like support for multithreading etc.
-## Google Test
-https://github.com/google/googletest
-## Boost Test
-http://www.boost.org/doc/libs/1_63_0/libs/test/doc/html/index.html
+# Google Test
+[Site](https://github.com/google/googletest)
+[Tutorial](https://blog.jetbrains.com/rscpp/unit-testing-google-test/)
+
 
