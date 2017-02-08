@@ -1,0 +1,1 @@
+The C# coding convention has been described in detail [here](http://www.dofactory.com/reference/csharp-coding-standards).
