@@ -1,12 +1,20 @@
 # C-sharp
 
-https://github.com/nunit/docs/wiki
-
-# NUnit for C-sharp
+## NUnit for C-sharp
 
 ## Possibilities:
-1. Testing C#, F#, even c++
-2. Nice
+1. Testing C#, F#, even c++.
+
+# NUnit links:
+https://www.nunit.org/
+https://github.com/nunit/docs/wiki
+http://www.nunit.org/index.php?p=quickStart&r=2.6.4
+
+# Motivation:
+The reason of testing C# is making sure all of the functionalities of backend are working.
+We'll be testing execution of algorythms written in C# or F# or just execution of matlab algorithms.
+Furthermore we need to test all the actions regarding database or returning results.
+We have to make sure that every action user does, it works properly.
 
 ## xUnit frameworks:
 
