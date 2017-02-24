@@ -20,3 +20,6 @@ if (true)
 }
 ```
 Also, prefixing pointers with p, i. e. m_pWindow, or pObject.
+
+When in doubt, please refer to 
+http://www.insomniacgames.com/core-coding-standard/
