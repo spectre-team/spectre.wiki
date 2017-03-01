@@ -5,7 +5,7 @@
 + *Provide a CI configuration file* (for now only GUI setup is done)
 + Put the file in the repository
 + Connect to server after each push to the remote repository (done automatically)
-+ Fire all the light tests (tests have to be tagged with proper category)
++ Fire all the light tests (heavy algorithms tests are part of .dll which is excluded in usual test run)
 
 Algo test will be heavier so:
 + Build server which will fire all of those tests once without being triggered by GitHub
