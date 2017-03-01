@@ -10,6 +10,8 @@ https://www.nunit.org/
 https://github.com/nunit/docs/wiki
 http://www.nunit.org/index.php?p=quickStart&r=2.6.4
 
+[Syntax sample](https://github.com/nunit/nunit-csharp-samples/blob/master/syntax/AssertSyntaxTests.cs)
+
 # Motivation:
 The reason of testing C# is making sure all of the functionalities of backend are working.
 We'll be testing execution of algorythms written in C# or F# or just execution of matlab algorithms.
