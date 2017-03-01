@@ -12,6 +12,7 @@ http://www.nunit.org/index.php?p=quickStart&r=2.6.4
 
 [C# syntax sample](https://github.com/nunit/nunit-csharp-samples/blob/master/syntax/AssertSyntaxTests.cs)
 [CLI syntax sample](https://github.com/nunit/nunit-cpp-samples/blob/master/syntax/cpp-cli-syntax.cpp)
+[F# syntax sample](https://github.com/nunit/nunit-fsharp-samples/blob/master/syntax/AssertSyntaxTests.fs)
 
 # Motivation:
 The reason of testing C# is making sure all of the functionalities of backend are working.
