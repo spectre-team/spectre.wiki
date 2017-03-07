@@ -1,6 +1,17 @@
 # Convention
 
-The C# coding convention has been described in detail [here](http://www.dofactory.com/reference/csharp-coding-standards).
+## General
+
+The C# coding convention has been described in detail
+[here](http://www.dofactory.com/reference/csharp-coding-standards).
+
+## Ambiguities resolved
+
+This section will enlarge as doubts will appear.
+
+Current convention:
+
+* Private variables are started with underscore
 
 # IDisposable
 
