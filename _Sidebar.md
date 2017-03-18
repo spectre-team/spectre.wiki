@@ -7,3 +7,4 @@
 4. [Documentation](./documentation-general-information)
 5. [Coding conventions](./Coding-convetions)
 6. [Model View Controller Schema](./MVC.png)
+7. [Statistic library](./statistic-library)
