@@ -11,24 +11,24 @@ Y - tak \
 N - nie \
 Y? - chyba tak \
 N? - chyba nie \
-? - no idea \
+? - no idea 
 
-|                                    |Caffe	|Mlpack	|F#	|Shark	|Accord* |LibLinear \
-|Logistic regression                 |N?	|Y	|Y	|N	|Y	 |Y \
-|Backward learning                   |Y	        |Y?	|N?	|N	|N?	 |? \
-|Forward learning                    |Y	        |Y?	|N?	|N	|N?	 |? \
-|Stepwise feature selection          |N?	|N	|N?	|N	|Y	 |? \
-|Svm                                 |N?	|Y?	|N?	|Y	|Y	 |Y \
-|Hierarchical clustering             |N	        |Niby Y	|N?	|Y	|N	 |? \
-|k-means                             |N	        |Y	|Y	|Y	|Y	 |? \
-|c-means                             |N	        |N	|N	|N?	|N	 |? \
-|Deep learning                       |Y	        |Y	|N?	|Y?	|Y	 |? \
-|Dimensionality reduction            |Y	        |Y	|N?	|Y?	|Y	 |? \
-|Structures                                 arma::mat       Data<RealVector> 
-|                                 caffemodel          vector	
-|classification                        			        Y	            \
-|popularity                          very	good	good	good	good	 Avg? \
+| | Caffe | Mlpack | F# | Shark | Accord* | LibLinear |
+|------|:-:|:-:|---|---|---|---|
+|Logistic regression                 |N?	|Y	|Y	|N	|Y	 |Y |
+|Backward learning                   |Y	        |Y?	|N?	|N	|N?	 |? |
+|Forward learning                    |Y	        |Y?	|N?	|N	|N?	 |? |
+|Stepwise feature selection          |N?	|N	|N?	|N	|Y	 |? |
+|Svm                                 |N?	|Y?	|N?	|Y	|Y	 |Y |
+|Hierarchical clustering             |N	        |Niby Y	|N?	|Y	|N	 |? |
+|k-means                             |N	        |Y	|Y	|Y	|Y	 |? |
+|c-means                             |N	        |N	|N	|N?	|N	 |? |
+|Deep learning                       |Y	        |Y	|N?	|Y?	|Y	 |? |
+|Dimensionality reduction            |Y	        |Y	|N?	|Y?	|Y	 |? |
+|Structures                          |caffemodel|arma::mat|vector|Data<RealVector>|        |  |
+|Classification                      |          |       |       |Y       |        |  |
+|popularity                          |very	|good	|good	|good	|good	 |Avg? |
 
- 
+
 *Chyba nie da się korzystać z samego kodu funkcji \
 Theano i neon – bardziej mają funkcję do deep learningu obrazów z tego co patrzyłem. Nie mogłem specjalnie znaleźć powyższych funkcji.
