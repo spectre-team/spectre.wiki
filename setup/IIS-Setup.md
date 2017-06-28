@@ -5,7 +5,7 @@ click on *Turn Windows features on or off*.
 
 Make sure that marked in red are selected:
 
-![Windows Features](features.png)
+![Windows Features](./setup/features.png)
 
 When all are selected, a reboot may be required.
 
