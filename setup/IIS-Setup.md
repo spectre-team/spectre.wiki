@@ -5,7 +5,7 @@ click on *Turn Windows features on or off*.
 
 Make sure that marked in red are selected:
 
-![Windows features][features.png]
+![Windows Features](features.png)
 
 When all are selected, a reboot may be required.
 
@@ -59,4 +59,4 @@ Open `.\src\Spectre.sln` in Visual Studio and build it.
 
 ### Test if API is available
 
-1. Navigate [this link](ttp://localhost/spectre_api/api/preparations/1?spectrumId=1)
+1. Navigate [this link](http://localhost/spectre_api/api/preparations/1?spectrumId=1)
