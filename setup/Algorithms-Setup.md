@@ -10,5 +10,5 @@ found.
 # Known issues
 
 * If MATLAB itself has been installed after MCR (without all toolboxes), it may
-happen that project fails to find MCR in the system. It is necessacy to
+happen that project fails to find MCR in the system. It is necessary to
 reinstall it.
