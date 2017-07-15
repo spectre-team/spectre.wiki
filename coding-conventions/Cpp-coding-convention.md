@@ -21,5 +21,7 @@ if (true)
 ```
 Also, prefixing pointers with p, i. e. m_pWindow, or pObject.
 
+Please avoid using auto as it can potentially make the code barely readable.
+
 When in doubt, please refer to 
 http://www.insomniacgames.com/core-coding-standard/
