@@ -1,3 +1,5 @@
+# Naming Convention
+
 Descriptive names. If necessary, prefer long names over shortcuts.
 
 - Class names: PascalCase
@@ -12,7 +14,7 @@ Descriptive names. If necessary, prefer long names over shortcuts.
 - Enum names: PascalCase
 - Constants in enums: UPPERCASE_WITH_UNDERSCORES
 
-Braces: 
+Braces:
 ```C++
 if (true)
 {
@@ -23,5 +25,18 @@ Also, prefixing pointers with p, i. e. m_pWindow, or pObject.
 
 Please avoid using auto as it can potentially make the code barely readable.
 
-When in doubt, please refer to 
+When in doubt, please refer to
 http://www.insomniacgames.com/core-coding-standard/
+
+# New project guidelines
+
+When creating new project in C++, one should remember to add appropriate
+property sheet just after creation of the project. These file is dependent on
+the type of project created:
+
+1. For native C++ code project, the file is: `NativeProject.props`
+2. For native C++ test project, the file is: `NativeTestProject.props`
+3. For managed C++/CLI code project, the file is: `ManagedCppProject.props`
+4. For managed C++/CLI test project, the file is: `ManagedCppTestProject.props`
+
+All property sheet files are located in `.../src/PropertySheets`.
