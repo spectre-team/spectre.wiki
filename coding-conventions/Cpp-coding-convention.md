@@ -23,7 +23,16 @@ if (true)
 ```
 Also, prefixing pointers with p, i. e. m_pWindow, or pObject.
 
+# Basic type names
+
+We use short alias of each basic type, i.e. we use `unsigned` instead of
+`unsigned int`.
+
+# `auto`
+
 Please avoid using auto as it can potentially make the code barely readable.
+
+# Convention Reference
 
 When in doubt, please refer to
 http://www.insomniacgames.com/core-coding-standard/
