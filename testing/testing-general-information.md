@@ -4,9 +4,9 @@
 
 ## Tools
 
-* [C#](./C%23) - TBA
+* [C#](./C%23) - NUnit
 * [C++](./Cpp) - Google Test
-* [JS](./Frontend) - TBA
+* [JS](./Frontend) - Karma + Protractor
 
 ## Rules
 
@@ -21,8 +21,8 @@ sure its tests still pass.
 process.
 * The tests should be created in separate tests project and all the internal
 structure should mirror the original project's one.
-* Tests are done one per method, all the failures should be precisely pointed
-out during the execution (i.e. by means of asserts).
+* Tests are done one per method functionality, all the failures should be
+precisely pointed out during the execution (i.e. by means of asserts).
 
 # Manual testing
 
