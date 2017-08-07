@@ -1,6 +1,6 @@
 # Index
 
-1. [Model View Controller Schema](./MVC.png)
+1. Model View Controller Schema - [png](./MVC.png) [docx](./MVC.docx)
 2. [Statistic libraries](./statistic-library)
 3. [Machine learning libraries](./machine_learning_library)
 4. [File data format](./File-data-format)

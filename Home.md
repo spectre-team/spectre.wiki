@@ -2,7 +2,7 @@
 
 # Introduction
 
-This wiki is contains some general contribution rules to this repository.
+This wiki contains some general contribution rules to this repository.
 Before you contribute, please contact the leader of the Spectre Team,
 [Grzegorz Mrukwa](mailto:Grzegorz.Mrukwa@polsl.pl).
 
@@ -14,8 +14,10 @@ Right now, we're using:
 - c++ - for the implementation of algorithms
 - TypeScript (Angular) - web client
 
+[Here](./Setup) is short setup guide.
+
 Short guidelines have been prepared for each technology, either in
-[coding convention](./Coding-conventions), [testing](./Testing) and
+[coding convention](./Coding-conventions), [testing](./Testing) or
 [documentation guidelines](./documentation-guidelines).
 
 # General remarks
@@ -23,13 +25,10 @@ Short guidelines have been prepared for each technology, either in
 * Each code file should be started with standard header for Apache licence
 * Branches should be published outside, to GitHub, just when the task starts
 
-# Other
-
-For now, very simple [user stories](./User-stories) have been created.
-
 For the ease and convenience of development, some [frameworks](./frameworks)
 have been introduced. If you familiarize with them, it may save you a lot of
 work.
 
+# Other
 
-You can see [MVC schema](./MVC.png) or download [docx file](./MVC.docx) with this schema
+For now, very simple [user stories](./User-stories) have been created.
