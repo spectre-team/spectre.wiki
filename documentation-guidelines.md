@@ -37,7 +37,7 @@ an HTML help file.
 
 ## Standard Documentation Tags
 Here are the standard XML tags that Visual Studio and documentation generators
-recognize. 
+recognize.
 
 **Important remark**: Tags denoted as **Obligatory** are required to appear in the code.
 
@@ -46,7 +46,7 @@ recognize.
 <summary>...</summary>
 ```
 Indicates the tool tip that IntelliSense should display for the type or member;
-typically a single phrase or sentence. 
+typically a single phrase or sentence.
 
 
 
