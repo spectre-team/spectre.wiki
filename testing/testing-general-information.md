@@ -10,19 +10,44 @@
 
 ## Rules
 
-* Everybody who writes an implementation of some functionality is **obliged** to
-write tests to it.
-* Tests should span as many **different** use conditions as possible, such as
-boundary conditions, invalid input, etc.
-* Everybody who modifies existing, tested implementation is **obliged** to make
-sure its tests still pass.
+### Naming
+
+Tests are done one per method functionality, all the failures should be
+precisely pointed out during the execution (i.e. by means of asserts).
+
+Tests should be named in such a way, that describes the assumption or requirement which is under test. It should be as precise as possible.
+
+Wrong names:
+
+* `get_[property_name]`
+* `[function_name]_works_properly`
+
+Valid names:
+
+* `constructor_throws_on_inconsistent_input_sizes`
+* `[function_name]_throws_on_null_[parameter_name]`
+* `[class_name]_initializes_for_valid_inputs`
+* `minimum_of_empty_collection_is_zero`
+
+### Responsibility
+
+Everybody who writes an implementation of some functionality is **obliged** to write tests to it. Everybody who modifies existing, tested implementation is **obliged** to make sure its tests still pass.
+
+### Coverage
+
+Tests should span as many **different** use conditions as possible, such as
+boundary conditions, invalid input, etc. We target maximal coverage.
+
+### Code review
+
 * Code without or with incomplete tests will not pass the code review process.
 * Code that does not pass **all** the tests will not pass the code review
 process.
-* The tests should be created in separate tests project and all the internal
+
+### Organization of test projects
+
+The tests should be created in separate tests project and all the internal
 structure should mirror the original project's one.
-* Tests are done one per method functionality, all the failures should be
-precisely pointed out during the execution (i.e. by means of asserts).
 
 # Manual testing
 
