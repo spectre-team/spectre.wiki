@@ -24,3 +24,7 @@ type (unprocessed, preprocessed, etc.)
 
 * [Site](https://github.com/google/googletest)
 * [Tutorial](https://blog.jetbrains.com/rscpp/unit-testing-google-test/)
+
+# Coverage
+
+Locally, code coverage may be measured using [OpenCppCoverage](https://github.com/OpenCppCoverage/OpenCppCoverage), which is also [an extension to Visual Studio](https://marketplace.visualstudio.com/items?itemName=OpenCppCoverage.OpenCppCoveragePlugin).
